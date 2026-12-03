@@ -3,7 +3,7 @@
 Sistemas de recomendação: retrieval, ranking, conteúdo multimodal, avaliação offline e online.
 
 <!-- BEGIN:INDEX -->
-15 fontes
+16 fontes
 
 | Fonte | Tipo | Status | Prior. | Esforço | Salva em |
 |---|---|---|---|---|---|
@@ -22,4 +22,5 @@ Sistemas de recomendação: retrieval, ranking, conteúdo multimodal, avaliaçã
 | [A/B Agent: A Self-Evolving Agent for Strategy Iteration in Industrial A/B Testing](a-b-agent-a-self-evolving-agent-for-strategy-iteration-in-in.md) | paper | triaged | 2 | weekend | 2026-11-09 |
 | [Multimedia Asset Personalization via Multimodal Embeddings at Netflix](multimedia-asset-personalization-via-multimodal-embeddings-a.md) | paper | triaged | 2 | 1h | 2026-11-17 |
 | [PRAGMA: Revolut Foundation Model](pragma-revolut-foundation-model.md) | paper | triaged | 2 | weekend | 2026-11-19 |
+| [Causal Representations for Generalisable Recommendation (blog do Spotify Research)](causal-representations-for-generalisable-recommendation-blog.md) | blog | triaged | 2 | 1h | 2026-12-03 |
 <!-- END:INDEX -->
